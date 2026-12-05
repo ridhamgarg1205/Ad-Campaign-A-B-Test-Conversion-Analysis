@@ -343,7 +343,7 @@ Jupyter Notebook
 
 ## Author
 
-**Lavanya Yogedra Lahane**
+**Ridham Garg**
 
 2023epb1271@iitrpr.ac.in
 
